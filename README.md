@@ -3,4 +3,5 @@
 #### Группа: М8О-407Б-23
 ### Датасеты
 Классификация - https://archive.ics.uci.edu/dataset/73/mushroom
+
 Регрессия - https://archive.ics.uci.edu/dataset/162/forest+fires
